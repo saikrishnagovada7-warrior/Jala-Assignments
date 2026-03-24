@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Positions</title>
+    <link rel="stylesheet" href="layout.css">
+</head>
+
+<body>
+
+    <h2>Normal Flow</h2>
+    <p>
+        This type of element stays in place as part of the regular layout.
+    </p>
+
+    <div class="static-box">normal positioned block</div>
+
+    <h2>Offset Position</h2>
+    <p>
+        This one shifts slightly from its original spot.
+    </p>
+
+    <div class="relative-box">offset block</div>
+
+    <h2>Screen Fixed</h2>
+    <p>
+        This stays visible even when scrolling down the page.
+    </p>
+
+    <div class="fixed-box">always visible</div>
+
+    <h2>Placed Inside Container</h2>
+    <p>
+        This element sits inside another box based on its position.
+    </p>
+
+    <div class="container-box">
+        outer container
+        <div class="absolute-box">inner box</div>
+    </div>
+
+    <p>
+        Scroll to watch the top bar stick in place.
+    </p>
+
+    <div class="sticky-box">top bar</div>
+
+    <div style="height: 1700px;">
+        <p>
+            Scrolling area to test sticky behavior.
+        </p>
+        <p>
+            Move up and down to see how it reacts.
+        </p>
+    </div>
+
+</body>
+</html>

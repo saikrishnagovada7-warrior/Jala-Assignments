@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Limits Example</title>
+</head>
+
+<body>
+
+    <h1>Practice with Input Restrictions</h1>
+
+    <form>
+        <label for="nation">Nation:</label><br>
+        <input type="text" id="nation" value="JAPAN" disabled><br>
+
+        <label for="region">Region:</label><br>
+        <input type="text" id="region" value="Tokyo">
+    </form>
+
+    <br>
+
+    <form>
+        <label for="birth">Select date before 1995:</label>
+        <input type="date" id="birth" max="1994-12-31"><br><br>
+
+        <label for="join">Select date after 2023:</label>
+        <input type="date" id="join" min="2024-01-01"><br><br>
+
+        <label for="items">Items (1 to 8):</label>
+        <input type="number" id="items" min="1" max="8">
+    </form>
+
+    <br>
+
+    <form>
+        <label for="home">Home Address:</label><br>
+        <input type="text" id="home" size="45"><br>
+
+        <label for="postal">Postal Code:</label><br>
+        <input type="text" id="postal" maxlength="6" size="6">
+    </form>
+
+    <br>
+
+    <form>
+        <label for="login">Login ID:</label><br>
+        <input type="text" id="login" value="user101" readonly><br>
+
+        <label for="alias">Alias:</label><br>
+        <input type="text" id="alias" value="UserOne">
+    </form>
+
+    <br>
+
+    <form>
+        <label for="mail">Email ID:</label>
+        <input type="text" id="mail" required>
+    </form>
+
+    <br>
+
+    <form>
+        <label for="office">Office Name:</label><br>
+        <input type="text" id="office" size="40"><br>
+
+        <label for="dept">Dept No:</label><br>
+        <input type="text" id="dept" size="4">
+    </form>
+
+    <br>
+
+    <form>
+        <label for="vehicle">Vehicle:</label><br>
+        <input type="text" id="vehicle" value="BMW"><br>
+
+        <label for="type">Type:</label><br>
+        <input type="text" id="type" value="M5 Competition">
+    </form>
+
+</body>
+</html>

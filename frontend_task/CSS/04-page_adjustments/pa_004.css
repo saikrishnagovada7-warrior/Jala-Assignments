@@ -1,0 +1,42 @@
+#block-0 {
+    padding: 22px;
+}
+
+#block-1 {
+    padding-bottom: 26px;
+}
+
+#block-2 {
+    margin: 22px 48px 72px;
+}
+
+#block-3 {
+    margin: 14px 22px 32px 36px;
+}
+
+.container {
+    background-color: lightskyblue;
+    display: inline-block;
+    margin: 14px;
+}
+
+div {
+    background-color:yellow;
+    color:black;
+    font-family: Verdana, sans-serif;
+    font-weight: 600;
+    margin: 14px;
+    display: inline-block;
+    text-align: center;
+}
+
+.inner {
+    background-color: yellow;
+    border-radius: 4px;
+    color: black;
+    font-family: Verdana, sans-serif;
+    font-weight: 600;
+    padding: 14px;
+    display: inline-block;
+    text-align: center;
+}

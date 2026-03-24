@@ -1,0 +1,15 @@
+body {
+    background-color: #f0f0f0;
+}
+
+#wrapper {
+    height: 310px;
+    background-color: #ffffff;
+}
+
+.content-box {
+    width: 155px;
+    height: 105px;
+    background-color: #98fb98;
+    overflow: auto;
+}

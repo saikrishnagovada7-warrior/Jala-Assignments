@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Array Reverse Sorting</h2>
+
+    <p id="list1"></p>
+    <p id="list2"></p>
+
+    <script>
+        const names = [
+            "Nandini",
+            "Amulya",
+            "Krishna",
+            "Priya",
+            "Saithi",
+            "siri"
+        ];
+
+        document.getElementById("list1").innerHTML = "List: " + names.join(", ");
+
+        names.sort();
+        names.reverse();
+
+        document.getElementById("list2").innerHTML = "Sorted Desc: " + names.join(", ");
+    </script>
+
+</body>
+</html>

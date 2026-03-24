@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Display and Visibility Demo</title>
+    <style>
+        h2.show {
+            visibility: visible;
+        }
+
+        h2.hide {
+            visibility: hidden;
+        }
+
+        tr.skip {
+            visibility: collapse;
+        }
+
+        table, td {
+            border: 1px solid #000;
+        }
+
+        .hidden-block {
+            display: none;
+        }
+
+        .inline-box {
+            display: inline;
+            background-color: #ddd;
+        }
+
+        .block-box {
+            display: block;
+            background-color: #bde0ff;
+        }
+
+        .content-box {
+            display: contents;
+        }
+
+        .list-box {
+            display: list-item;
+            margin-left: 22px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Visibility and display examples</h1>
+
+    <h2 class="show">This is visible</h2>
+
+    <h2 class="hide">This is hidden</h2>
+
+    <p>Hidden elements still occupy space on the page</p>
+
+    <table>
+        <tr>
+            <td>Data</td>
+            <td>One</td>
+        </tr>
+        <tr class="skip">
+            <td>Data</td>
+            <td>Two</td>
+        </tr>
+        <tr>
+            <td>Data</td>
+            <td>Three</td>
+        </tr>
+    </table>
+
+    <h2>Display types</h2>
+
+    <p class="hidden-block">This line is not shown</p>
+
+    <div class="inline-box">Inline element</div>
+
+    <span class="block-box">Block element</span>
+
+    <div class="content-box">No container box</div>
+
+    <div class="list-box">Appears like list item</div>
+
+</body>
+</html>

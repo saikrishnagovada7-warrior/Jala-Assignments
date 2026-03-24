@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h1>Working with this and button action</h1>
+
+    <p id="msg"></p>
+    <button onclick="hideText()">Click Me</button>
+
+    <script>
+        function hideText() {
+            document.getElementById("msg").style.display = "none";
+        }
+
+        const person = {
+            name: "Mikasa",
+            surname: "yeager",
+            getFull: function () {
+                return this.name + " " + this.surname;
+            }
+        };
+
+        document.getElementById("msg").innerHTML = person.getFull();
+    </script>
+
+</body>
+</html>

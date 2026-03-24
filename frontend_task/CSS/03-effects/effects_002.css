@@ -1,0 +1,38 @@
+.box {
+    width: 230px;
+    height: 230px;
+    background-color: #0a7f7f;
+    border-radius: 10px;
+    animation: goRight 2s linear 1s 3;
+}
+
+@keyframes goRight {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(190px);
+    }
+}
+
+.pagination {
+    display: inline-block;
+}
+
+.pagination a {
+    float: left;
+    padding: 9px 13px;
+    margin: 0 4px;
+    border: 2px solid #c9e4e4;
+    text-decoration: none;
+    color: #2b2b2b;
+}
+
+.pagination a.selected {
+    background-color: #0a7f7f;
+    color: #ffffff;
+}
+
+.pagination a:hover:not(.selected) {
+    background-color: #edf7f7;
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Display Date and Time on Click</h2>
+
+    <button id="timeBtn">Show Time</button>
+
+    <p id="output"></p>
+
+    <script>
+        var btn = document.getElementById("timeBtn");
+        var text = document.getElementById("output");
+
+        btn.addEventListener("click", function () {
+            text.innerHTML = new Date().toLocaleString();
+        });
+    </script>
+
+</body>
+</html>

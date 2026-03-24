@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Simple counter using getter and setter</h2>
+
+    <p id="display"></p>
+
+    <script>
+        const counter = { num: 0 };
+
+        Object.defineProperty(counter, "start", {
+            get: function () {
+                this.num = 0;
+            }
+        });
+
+        Object.defineProperty(counter, "up", {
+            get: function () {
+                this.num++;
+            }
+        });
+
+        Object.defineProperty(counter, "down", {
+            get: function () {
+                this.num--;
+            }
+        });
+
+        Object.defineProperty(counter, "plus", {
+            set: function (v) {
+                this.num += v;
+            }
+        });
+
+        Object.defineProperty(counter, "minus", {
+            set: function (v) {
+                this.num -= v;
+            }
+        });
+
+        counter.start;
+        counter.plus = 80;
+        counter.minus = 30;
+        counter.up;
+        counter.down;
+
+        document.getElementById("display").innerHTML = "Result: " + counter.num;
+    </script>
+
+</body>
+</html>

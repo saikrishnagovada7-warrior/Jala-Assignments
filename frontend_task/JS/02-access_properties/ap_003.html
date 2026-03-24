@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Click Counter Demo</title>
+</head>
+
+<body>
+
+    <h4>Counting Button Clicks</h4>
+
+    <button id="pressBtn">Press</button>
+
+    <p>Number of clicks: <span id="showCount">0</span></p>
+
+    <script>
+        var count = 0;
+        var btn = document.getElementById("pressBtn");
+        var text = document.getElementById("showCount");
+
+        btn.onclick = function () {
+            count = count + 1;
+            text.innerHTML = count;
+        };
+    </script>
+
+</body>
+</html>

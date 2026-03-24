@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Using for in loop with object</h2>
+    <p>Displaying object values one by one</p>
+
+    <p id="data"></p>
+
+    <script>
+        const car = { brand: "Honda", model: "City", year: 2020 };
+
+        let text = "";
+
+        for (let item in car) {
+            text += car[item] + " ";
+        }
+
+        document.getElementById("data").innerHTML = text;
+    </script>
+
+</body>
+</html>

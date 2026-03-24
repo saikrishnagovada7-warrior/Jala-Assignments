@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Adding property using prototype</h2>
+
+    <p id="result"></p>
+
+    <script>
+        function Student(name, branch, year) {
+            this.name = name;
+            this.branch = branch;
+            this.year = year;
+        }
+
+        Student.prototype.college = "Engineering College";
+
+        const s1 = new Student("Nandini", "CSE", 69);
+
+        document.getElementById("result").innerHTML =
+            "College: " + s1.college;
+    </script>
+
+</body>
+</html>

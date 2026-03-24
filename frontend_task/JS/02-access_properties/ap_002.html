@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Call and apply example</h2>
+
+    <p id="res"></p>
+
+    <script>
+        const info = {
+            show: function (city, pin) {
+                return this.first + " " + this.last + " - " + city + " " + pin;
+            }
+        };
+
+        const person = {
+            first: "Nandini",
+            last: "Krishna"
+        };
+
+        document.getElementById("res").innerHTML = info.show.apply(
+            person,
+            ["kerala", "600001"]
+        );
+
+        document.getElementById("res").innerHTML = info.show.call(
+            person,
+            "Kerala",
+            "600001"
+        );
+    </script>
+
+</body>
+</html>

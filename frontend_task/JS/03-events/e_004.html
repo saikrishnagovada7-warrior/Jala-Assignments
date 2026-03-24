@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script>
+        function storeValue(key, value, days) {
+            var d = new Date();
+            d.setTime(d.getTime() + days * 24 * 60 * 60 * 1000);
+            var exp = "expires=" + d.toUTCString();
+            document.cookie = key + "=" + value + ";" + exp + ";path=/";
+        }
+
+        function readValue(key) {
+            var name = key + "=";
+            var data = decodeURIComponent(document.cookie).split(";");
+
+            for (var i = 0; i < data.length; i++) {
+                var c = data[i].trim();
+                if (c.indexOf(name) == 0) {
+                    return c.substring(name.length, c.length);
+                }
+            }
+            return "";
+        }
+
+        function loadUser() {
+            var name = readValue("name");
+
+            if (name != "") {
+                alert("Hi " + name);
+            } else {
+                name = prompt("Enter your name", "");
+                if (name != "" && name != null) {
+                    storeValue("name", name, 7);
+                }
+            }
+        }
+    </script>
+</head>
+
+<body onload="loadUser()">
+
+    <h1>Toy Storage Demo</h1>
+    <p>User name will be saved and shown next time.</p>
+
+</body>
+</html>

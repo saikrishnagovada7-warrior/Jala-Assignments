@@ -1,0 +1,15 @@
+ul.style-one {
+    list-style-type: square;
+}
+
+ul.style-two {
+    list-style-type: circle;
+}
+
+ol.style-three {
+    list-style-type: lower-alpha;
+}
+
+ol.style-four {
+    list-style-type: upper-roman;
+}

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Using JSON data</h2>
+    <p id="data"></p>
+
+    <script>
+        const jsonText = '{"name":"Watch", "brand":"Fastrack", "price":6900}';
+        const result = JSON.parse(jsonText);
+
+        document.getElementById("data").innerHTML = result.brand;
+    </script>
+
+</body>
+</html>

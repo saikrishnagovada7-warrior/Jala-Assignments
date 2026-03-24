@@ -1,0 +1,7 @@
+div {
+    border: 6px solid deeppink;
+    border-style: groove ridge inset outset;
+    padding: 12px;
+    margin: 8px;
+    display: inline-block;
+}

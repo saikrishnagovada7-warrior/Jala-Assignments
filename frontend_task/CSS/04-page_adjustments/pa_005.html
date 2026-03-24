@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Background Layers</title>
+    <style>
+        #section {
+            background-image: url("https://www.transparenttextures.com/patterns/asfalt-light.png"),
+                              url("https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Map_marker.svg/200px-Map_marker.svg.png");
+            background-position: left top, right bottom;
+            background-size: auto, 130px 130px;
+            background-repeat: repeat, no-repeat;
+            padding: 170px;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Layered background demo</h1>
+
+    <div id="section">
+        <h2>Dual background area</h2>
+        <p>
+            This block combines a repeating texture with a fixed icon placed in a corner
+        </p>
+        <p>
+            Both layers can be controlled independently using multiple values
+        </p>
+    </div>
+
+</body>
+</html>

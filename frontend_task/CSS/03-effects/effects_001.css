@@ -1,0 +1,20 @@
+.photo {
+    width: 1280px;
+    height: 720px;
+    background-image: url("https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1280&q=80");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    opacity: 1;
+    transition: 0.4s ease;
+}
+
+.photo:hover {
+    opacity: 0.65;
+    box-shadow: 0 0 120px rgb(0, 180, 240);
+}
+
+p {
+    color: maroon;
+    text-transform: uppercase;
+}
